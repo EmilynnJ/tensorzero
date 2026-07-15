@@ -482,6 +482,15 @@ wheels = [
 ]
 
 [[package]]
+name = "dacite"
+version = "1.9.2"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/55/a0/7ca79796e799a3e782045d29bf052b5cde7439a2bbb17f15ff44f7aacc63/dacite-1.9.2.tar.gz", hash = "sha256:6ccc3b299727c7aa17582f0021f6ae14d5de47c7227932c47fec4cdfefd26f09", size = 22420, upload-time = "2025-02-05T09:27:29.757Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/94/35/386550fd60316d1e37eccdda609b074113298f23cef5bddb2049823fe666/dacite-1.9.2-py3-none-any.whl", hash = "sha256:053f7c3f5128ca2e9aceb66892b1a3c8936d02c686e707bee96e19deef4bc4a0", size = 16600, upload-time = "2025-02-05T09:27:24.345Z" },
+]
+
+[[package]]
 name = "datasets"
 version = "3.6.0"
 source = { registry = "https://pypi.org/simple" }
@@ -2687,22 +2696,22 @@ wheels = [
 
 [[package]]
 name = "tensorzero"
-version = "2025.8.0"
+version = "2026.6.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
+    { name = "dacite" },
     { name = "httpx" },
     { name = "typing-extensions" },
     { name = "uuid-utils" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/4c/7a/27d0f2046827dd99772721a8bff371b331273806880396c58f7e52b4c8bb/tensorzero-2025.8.0.tar.gz", hash = "sha256:8dfc7eadbcf10d29e45c8eb397a913e06e2f1eae9b23979cfa5d657422530519", size = 1226821, upload-time = "2025-08-06T04:15:49.024Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/34/25/932f78db3755656a969f0c023b65742f501a3763a6ba9b5f6ac231ba580e/tensorzero-2026.6.0.tar.gz", hash = "sha256:d27d4b79c412c888d1edf0d0a9ec99a664976a63cb4e6568a35e3e2529990784", size = 2254150, upload-time = "2026-06-04T15:54:03.621Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/58/71/a8bc093294835d86b98c3c3c1328dd069fdbb6f5717c2cc3658322fa01bf/tensorzero-2025.8.0-cp39-abi3-macosx_10_12_x86_64.whl", hash = "sha256:d2be8c569362aa5c12073935346b0350b2adb4a87458402288809a94fdd52e33", size = 16615282, upload-time = "2025-08-06T04:15:42.789Z" },
-    { url = "https://files.pythonhosted.org/packages/e6/7a/eaf2393640d714b4b6df8329eed92643908df306016161f951e7bb9f15ad/tensorzero-2025.8.0-cp39-abi3-macosx_11_0_arm64.whl", hash = "sha256:e5b7fade5c8eb43f2bda1fa5808ffe2d5c37a0ea11c78093851a4e0e09c3504a", size = 15690097, upload-time = "2025-08-06T04:15:40.769Z" },
-    { url = "https://files.pythonhosted.org/packages/a1/00/e5704e5784862c617f789e32673c0d58d6831f01e3c69a9c859f46494f5b/tensorzero-2025.8.0-cp39-abi3-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:9d7630c188a5130c316b083fef3903e3387564bcf8d16b4cf2feba9742228840", size = 16185330, upload-time = "2025-08-06T04:15:36.205Z" },
-    { url = "https://files.pythonhosted.org/packages/72/72/e82f40aa70a2087a10dedfdfbd48ef3b58e5e89647dc910bd5a045aa82e2/tensorzero-2025.8.0-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:4dcd42b560d18225236f26cd9980b4c92f03af4052b0d2209b286fcdb929f952", size = 17451477, upload-time = "2025-08-06T04:15:38.747Z" },
-    { url = "https://files.pythonhosted.org/packages/33/31/dbcfb15520d975e85f279a20005a9657956cb15ae15df20960fc6b44a97e/tensorzero-2025.8.0-cp39-abi3-musllinux_1_2_aarch64.whl", hash = "sha256:db4d2f6040c1cfa65c20cd8c720ac752b4e84c5c39c6f26575e595848fe47e14", size = 16259859, upload-time = "2025-08-06T04:15:44.885Z" },
-    { url = "https://files.pythonhosted.org/packages/da/df/fd710a6167dd675e8901fc630477c855ba30869adbe99b4a5c2fa86829a5/tensorzero-2025.8.0-cp39-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:9474297e926dc1fce6a0eed007a1cb488a477a523a72dfb0b7ff443e71207515", size = 17662690, upload-time = "2025-08-06T04:15:47.188Z" },
-    { url = "https://files.pythonhosted.org/packages/55/c4/5f205309e8e36f8f6375dff1655e600e7486f88deab6bd28a75ed5da4821/tensorzero-2025.8.0-cp39-abi3-win_amd64.whl", hash = "sha256:5e749bf00c135fd8dcf3e6ae868c0acb366cf735782bac26b3d8b771e9f98b6f", size = 17443200, upload-time = "2025-08-06T04:15:50.389Z" },
+    { url = "https://files.pythonhosted.org/packages/ee/e8/a791e45a9dc5c258613c46b7d8438fe6df25942ccebc2abf609a822acd0e/tensorzero-2026.6.0-cp310-abi3-macosx_11_0_arm64.whl", hash = "sha256:7a99799e9a3a924984573ace1e16e2ac56c28888c30290be48b7ea7423390b55", size = 38409029, upload-time = "2026-06-04T15:53:52.609Z" },
+    { url = "https://files.pythonhosted.org/packages/23/1f/002bcca5eaebba838a247e269adc21d5f8f644cd5619b976168b2be8d032/tensorzero-2026.6.0-cp310-abi3-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:3db2adf01b0737800966a4e1be592eb5e57ffc7549658263d3d97a7a45ed107f", size = 41388155, upload-time = "2026-06-04T15:53:43.392Z" },
+    { url = "https://files.pythonhosted.org/packages/d1/3d/6b99b1992c7031753825cad1fa9623d09820135bef9a8ab93524b2862b4a/tensorzero-2026.6.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:e23151baa7d3841808354d2517750b786cfa7680336e7762ece67e8fa185ba68", size = 42159986, upload-time = "2026-06-04T15:53:48.059Z" },
+    { url = "https://files.pythonhosted.org/packages/dc/df/d66c5832c4cd77f2d700691072c5ea84c1539b5e7b7867e972de981b426d/tensorzero-2026.6.0-cp310-abi3-musllinux_1_2_aarch64.whl", hash = "sha256:4539c846b68b62957fc76ba64df154b1c00d0a5d206e1b7b2a8ee2dc8a7b8b2a", size = 41556362, upload-time = "2026-06-04T15:53:56.763Z" },
+    { url = "https://files.pythonhosted.org/packages/b1/82/3e26232f7bcd9b0a16a6090b5227cde743b8aeaebe0750bb68c4eb9e9f26/tensorzero-2026.6.0-cp310-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:50f8c6bd6ecf321d2cc94596d47d8e749fbf9e08ae0baa75ee024eb72605f9f4", size = 42497066, upload-time = "2026-06-04T15:54:00.434Z" },
+    { url = "https://files.pythonhosted.org/packages/4a/20/b4b0194315095193a92f4930469248e2e184c96ec4b06070333aa2fa3bea/tensorzero-2026.6.0-cp310-abi3-win_amd64.whl", hash = "sha256:832b46d04de255a9ef0ca5f5db3e33d75c6bc31fa33cd15efccb0e81ada8d2d1", size = 37423961, upload-time = "2026-06-04T15:54:08.055Z" },
 ]
 
 [[package]]
@@ -2731,7 +2740,7 @@ requires-dist = [
     { name = "notebook" },
     { name = "numpy" },
     { name = "pandas" },
-    { name = "tensorzero", specifier = ">=2025.8.0" },
+    { name = "tensorzero", specifier = ">=2026.6.0" },
     { name = "toml" },
     { name = "unsloth", specifier = "==2025.8.1" },
 ]
